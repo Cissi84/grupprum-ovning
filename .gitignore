@@ -1,0 +1,12 @@
+# Skapas på nytt vid varje körning – hör inte hemma i repot
+__pycache__/
+.pytest_cache/
+test-results/
+*.log
+
+# Lokala miljöer och systemfiler
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
