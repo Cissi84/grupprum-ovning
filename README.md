@@ -42,10 +42,21 @@ Varje pull request kontrolleras automatiskt av GitHub Actions (fliken *Checks*):
 
 Kör testerna själv (valfritt, kräver Python):
 
+Mac och Linux:
+
 ```
 python3 -m pip install -r requirements.txt
 python3 -m pytest -q
 ```
+
+Windows (Git Bash, PowerShell eller kommandotolken) – skriv `python` i stället för `python3`:
+
+```
+python -m pip install -r requirements.txt
+python -m pytest -q
+```
+
+Fungerar inte `python` på Windows? Prova `py` i stället, t.ex. `py -m pytest -q`.
 
 ## Överenskommelser i repot
 
