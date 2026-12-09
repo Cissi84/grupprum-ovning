@@ -16,3 +16,7 @@ def test_bokning_pa_fyra_timmar_godkanns():
 
 def test_bokning_pa_fem_timmar_nekas():
     assert not bokning_ar_giltig(5)
+
+
+def test_bokning_pa_noll_timmar_nekas():
+    assert not bokning_ar_giltig(0)
